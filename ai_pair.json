@@ -1,0 +1,19 @@
+{
+    "pair_id": "AI_01",
+    "domain": "Artificial Intelligence",
+    "paper_a": {
+        "title": "Scaling Laws for Neural Language Models",
+        "authors": "Kaplan et al.",
+        "year": 2020
+    },
+    "paper_b": {
+        "title": "Training Compute-Optimal Large Language Models",
+        "authors": "Hoffmann et al.",
+        "year": 2022
+    },
+    "conflicting_claim": "The papers disagree on how model size and training data should be balanced under a fixed compute budget.",
+    "conflict_type": "methodological_disagreement",
+    "evidence_a": "Kaplan et al. found that compute-optimal training favoured increasing model size relatively faster than training data.",
+    "evidence_b": "Hoffmann et al. found that models were often undertrained and recommended increasing model size and training data together. Their Chinchilla analysis suggested approximately 20 training tokens per model parameter.",
+    "explanation": "Both papers investigate how to use computing resources efficiently when training language models. However, they recommend different ways of balancing model size and training data."
+}

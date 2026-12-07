@@ -1,0 +1,21 @@
+{
+    "pair_id": "PSY_01",
+    "domain": "Psychology",
+    "paper_a": {
+        "title": "Inhibiting and Facilitating Conditions of the Human Smile: A Nonobtrusive Test of the Facial Feedback Hypothesis",
+        "authors": "Strack, Martin, and Stepper",
+        "year": 1988,
+        "doi": "10.1037/0022-3514.54.5.768"
+    },
+    "paper_b": {
+        "title": "Registered Replication Report: Strack, Martin, & Stepper (1988)",
+        "authors": "Wagenmakers et al.",
+        "year": 2016,
+        "doi": "10.1177/1745691616674458"
+    },
+    "conflicting_claim": "The papers disagree on whether facial muscle movements influence people's emotional experiences.",
+    "conflict_type": "replication_failure",
+    "evidence_a": "Strack et al. found that participants holding a pen with their teeth rated cartoons as funnier than participants holding it with their lips. Their experiments supported the facial feedback hypothesis.",
+    "evidence_b": "Wagenmakers et al. conducted a registered replication across 17 laboratories with 1,894 participants. They found almost no difference between the two groups, failing to reproduce the original effect.",
+    "explanation": "The original study supported the idea that facial muscle movements can influence emotional experiences. However, the large-scale replication found no convincing evidence of the same effect. This is an example of a replication failure."
+}

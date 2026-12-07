@@ -1,0 +1,21 @@
+{
+    "pair_id": "ENV_01",
+    "domain": "Environmental Science",
+    "paper_a": {
+        "title": "Changes in Tropical Cyclone Number, Duration, and Intensity in a Warming Environment",
+        "authors": "Webster et al.",
+        "year": 2005,
+        "doi": "10.1126/science.1116448"
+    },
+    "paper_b": {
+        "title": "Trends in Global Tropical Cyclone Activity over the Past Twenty Years (1986\u20132005)",
+        "authors": "Klotzbach",
+        "year": 2006,
+        "doi": "10.1175/JCLI4137.1"
+    },
+    "conflicting_claim": "The papers disagree about whether global tropical cyclone activity, particularly the occurrence of intense cyclones, increased significantly during periods of rising sea-surface temperatures.",
+    "conflict_type": "methodological_disagreement",
+    "evidence_a": "Webster et al. analysed global cyclone records from 1970 to 2004 and reported that the number of Category 4\u20135 cyclones almost doubled between the compared periods.",
+    "evidence_b": "Klotzbach analysed global cyclone activity from 1986 to 2005 and found almost no change in global Accumulated Cyclone Energy (ACE). Category 4\u20135 cyclone counts increased by only about 10%, which he suggested could partly result from improved observation technology.",
+    "explanation": "Webster et al. reported a substantial increase in very intense tropical cyclones, while Klotzbach found no significant increase in overall global cyclone activity. The studies used different time periods and measures, which may explain their different conclusions."
+}

@@ -1,0 +1,62 @@
+[
+    {
+        "pair_id": "AI_01",
+        "strategy": "direct",
+        "model": "gemini-3.5-flash-lite",
+        "output": {
+            "conflicting_claim": "The optimal allocation of compute between model size (parameters) and dataset size (training tokens).",
+            "conflict_type": "contradictory_results",
+            "explanation": "Kaplan et al. (2020) concluded that compute-optimal scaling favors training very large models on relatively modest amounts of data. In contrast, Hoffmann et al. (2022) found that model size and training tokens should be scaled equally, demonstrating that Kaplan et al. under-allocated data for their models."
+        }
+    },
+    {
+        "pair_id": "AI_01",
+        "strategy": "evidence_based",
+        "model": "gemini-3.5-flash-lite",
+        "output": {
+            "conflicting_claim": "Kaplan et al. (2020) concluded that compute-optimal training favors scaling model size faster than dataset size (training very large models on modest amounts of data), whereas Hoffmann et al. (2022) concluded that model size and training tokens (dataset size) should be scaled equally for compute-optimal training.",
+            "conflict_type": "contradictory_results",
+            "explanation": "Paper A (Kaplan et al., 2020) and Paper B (Hoffmann et al., 2022) both investigate compute-optimal scaling laws for neural language models, but they arrive at conflicting conclusions regarding the optimal allocation of compute between model size and data size. Kaplan et al. found that compute-optimal analysis favors very large models on relatively modest amounts of data. In contrast, Hoffmann et al., after training over 400 models, found that model size and training tokens should be scaled equally, leading to their Chinchilla model which used substantially more training data."
+        }
+    },
+    {
+        "pair_id": "PSY_01",
+        "strategy": "direct",
+        "model": "gemini-3.5-flash-lite",
+        "output": {
+            "conflicting_claim": "Strack, Martin and Stepper (1988) concluded that facial feedback significantly affects humour responses (reporting a 0.82-point difference), whereas Wagenmakers et al. (2016) found no support for this effect in their direct replications, reporting a negligible difference of 0.03 points.",
+            "conflict_type": "replication_failure",
+            "explanation": "Paper A reports a positive finding supporting the facial feedback hypothesis based on an experiment where holding a pen with the teeth increased humour ratings compared to the lips condition. Paper B describes a large-scale registered replication involving 17 independent labs (1,894 participants) that failed to replicate this original finding, observing an effect essentially indistinguishable from zero."
+        }
+    },
+    {
+        "pair_id": "PSY_01",
+        "strategy": "evidence_based",
+        "model": "gemini-3.5-flash-lite",
+        "output": {
+            "conflicting_claim": "Paper A concludes that holding a pen with the teeth (facilitating facial feedback) increases humour responses compared to holding it with the lips, supporting the facial feedback hypothesis. Paper B, through 17 independent direct replications with 1,894 participants, finds virtually no difference in humour ratings between the conditions (a difference of 0.03 points), failing to support the original finding.",
+            "conflict_type": "replication_failure",
+            "explanation": "Paper A established an original finding supporting the facial feedback hypothesis using a pen-in-mouth paradigm with cartoon ratings. Paper B directly attempted to replicate Study 1 of Paper A across 17 independent laboratories with a much larger sample size (1,894 participants) and obtained a null result (a negligible difference of 0.03 points with a 95% confidence interval spanning zero), directly demonstrating a failure to replicate the original empirical claim."
+        }
+    },
+    {
+        "pair_id": "ENV_01",
+        "strategy": "direct",
+        "model": "gemini-3.5-flash-lite",
+        "output": {
+            "conflicting_claim": "The papers disagree on the interpretation and significance of the trends in Category 4 and 5 cyclones/hurricanes amid broader global activity patterns.",
+            "conflict_type": "contradictory_results",
+            "explanation": "Paper A reports a large increase in the number and proportion of Category 4 and 5 cyclones over a 35-year period in the context of increasing sea surface temperatures. In contrast, Paper B finds no significant change in global net tropical cyclone activity from 1986 to 2005, and attributes the observed small increase in Category 4 and 5 hurricanes largely to improvements in observational technology rather than a substantive climatic trend."
+        }
+    },
+    {
+        "pair_id": "ENV_01",
+        "strategy": "evidence_based",
+        "model": "gemini-3.5-flash-lite",
+        "output": {
+            "conflicting_claim": "Webster et al. (2005) reported a large increase in the number and proportion of Category 4 and 5 cyclones in a period of increasing sea surface temperatures, whereas Klotzbach (2006) reported only a small increase in Category 4 and 5 hurricanes, suggesting it was largely associated with improvements in observational technology.",
+            "conflict_type": "effect_size_disagreement",
+            "explanation": "Both papers agree on the general direction of the trend regarding intense cyclones (an increase in Category 4 and 5 storms), but they disagree on the magnitude and interpretation of this finding. Webster et al. describe a 'large increase' associated with increasing sea surface temperatures, while Klotzbach describes a 'small increase' that is attributed to improvements in observational technology rather than environmental factors. This constitutes a disagreement over the effect size and its primary driver."
+        }
+    }
+]
